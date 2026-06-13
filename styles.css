@@ -1,0 +1,32 @@
+/* ====================================
+   Horizon Dark — Nimbalyst theme
+   Inspired by https://horizontheme.netlify.app
+   ==================================== */
+
+/* Dark palette */
+:root[data-theme="horizon-dark"],
+.horizon-dark {
+  --nim-bg: #1C1E26;
+  --nim-bg-secondary: #232530;
+  --nim-bg-tertiary: #2E303E;
+  --nim-bg-hover: #2E303E;
+  --nim-text: #FDF0ED;
+  --nim-text-muted: #6C6F93;
+  --nim-text-faint: #555780;
+  --nim-border: #2E303E;
+  --nim-primary: #E95678;
+}
+
+/* Light palette */
+:root[data-theme="horizon-bright"],
+.horizon-bright {
+  --nim-bg: #FDF0ED;
+  --nim-bg-secondary: #FADAD1;
+  --nim-bg-tertiary: #F9CBBE;
+  --nim-bg-hover: #F9CBBE;
+  --nim-text: #1C1E26;
+  --nim-text-muted: #6C6F93;
+  --nim-text-faint: #9A9CB0;
+  --nim-border: #F9CBBE;
+  --nim-primary: #DA103F;
+}

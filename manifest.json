@@ -1,0 +1,33 @@
+{
+  "id": "com.nimbalyst.horizon-theme",
+  "name": "Horizon Theme",
+  "version": "1.0.0",
+  "description": "Horizon — beautifully warm dual theme for Nimbalyst",
+  "main": "dist/index.js",
+  "apiVersion": "1.0.0",
+  "styles": "styles.css",
+  "contributions": {
+    "themes": [
+      {
+        "id": "horizon-dark",
+        "name": "Horizon Dark",
+        "isDark": true,
+        "colors": {
+          "bg": "#1C1E26",
+          "text": "#FDF0ED",
+          "primary": "#E95678"
+        }
+      },
+      {
+        "id": "horizon-bright",
+        "name": "Horizon Bright",
+        "isDark": false,
+        "colors": {
+          "bg": "#FDF0ED",
+          "text": "#1C1E26",
+          "primary": "#DA103F"
+        }
+      }
+    ]
+  }
+}
